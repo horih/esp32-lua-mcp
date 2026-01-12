@@ -1,3 +1,14 @@
+# Demo
+
+<div align="center">
+  <video src="https://github.com/horih/esp32-lua-mcp/blob/df60e581607a8152e3b3caf52d3637c80b8f874f/sample/log.mp4" type="video/mp4"></video>
+</div>
+
+<div align="center">
+  <video src="https://github.com/horih/esp32-lua-mcp/blob/df60e581607a8152e3b3caf52d3637c80b8f874f/sample/led.mp4" type="video/mp4"></video>
+</div>
+
+
 # Requires
 - esp-idf
   - version 5.5.1
